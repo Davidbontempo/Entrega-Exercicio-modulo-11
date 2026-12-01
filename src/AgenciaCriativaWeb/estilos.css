@@ -1,0 +1,452 @@
+:root {
+    --cor-primaria: #4f46e5;
+    --cor-primaria-hover: #4338ca;
+    --cor-secundaria: #0f172a;
+    --cor-texto: #334155;
+    --cor-texto-suave: #64748b;
+    --cor-fundo: #ffffff;
+    --cor-fundo-alt: #f8fafc;
+    --cor-borda: #e2e8f0;
+    --raio-borda: 0.5rem;
+    --transicao: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 100%; /* 1rem = 16px padrão */
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--cor-texto);
+    background-color: var(--cor-fundo);
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: var(--raio-borda);
+}
+
+a {
+    font-size: 1.1rem;
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* =========================================
+   CLASSES UTILITÁRIAS E TIPOGRAFIA
+   ========================================= */
+.container {
+    width: 90%;
+    max-width: 75rem; /* ~1200px em rem */
+    margin: 0 auto;
+}
+
+.secao-espacamento {
+    padding: 5rem 0;
+}
+
+.fundo-alternativo {
+    background-color: var(--cor-fundo-alt);
+}
+
+.subtitulo {
+    display: inline-block;
+    font-size: 0.875rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--cor-primaria);
+    margin-bottom: 0.5rem;
+}
+
+h1, h2, h3 {
+    color: var(--cor-secundaria);
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: clamp(2rem, 4vw, 3.25rem);
+    margin-bottom: 1.25rem;
+}
+
+h2 {
+    font-size: clamp(1.75rem, 3vw, 2.5rem);
+    margin-bottom: 1.25rem;
+}
+
+h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.75rem;
+}
+
+.cabecalho-secao {
+    text-align: center;
+    margin-bottom: 3.5rem;
+}
+
+/* Botões */
+.btn-primario {
+    display: inline-block;
+    background-color: var(--cor-primaria);
+    color: #ffffff;
+    padding: 0.875em 1.75em;
+    margin-top: 1em;
+    margin-bottom: 1em;
+    border-radius: var(--raio-borda);
+    font-weight: 600;
+    font-size: 1rem;
+    border: none;
+    cursor: pointer;
+    transition: var(--transicao);
+}
+
+.btn-primario:hover {
+    background-color: var(--cor-primaria-hover);
+    transform: translateY(-0.125rem);
+}
+
+/* =========================================
+   CABEÇALHO E NAVEGAÇÃO (FLEXBOX)
+   ========================================= */
+.cabecalho {
+    background-color: lightgray;
+    border-bottom: 0.0625rem solid var(--cor-borda);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding: 1rem 0;
+}
+
+.cabecalho__conteudo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--cor-secundaria);
+}
+
+.logo span {
+    color: var(--cor-primaria);
+}
+
+.navegacao__lista {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.navegacao__lista a {
+    font-weight: 500;
+    font-size: 1rem;
+    transition: var(--transicao);
+}
+
+.navegacao__lista a:hover {
+    color: var(--cor-primaria);
+}
+
+.navegacao__lista .btn-destaque {
+    background-color: var(--cor-primaria);
+    color: #ffffff;
+    padding: 0.5em 1.25em;
+    border-radius: var(--raio-borda);
+}
+
+.navegacao__lista .btn-destaque:hover {
+    background-color: var(--cor-primaria-hover);
+    color: #ffffff;
+}
+
+/* Controle do menu responsivo */
+.menu-checkbox,
+.menu-icone {
+    display: none;
+}
+
+/* =========================================
+   SEÇÃO HOME / BANNER
+   ========================================= */
+.banner {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 4rem 0;
+}
+
+.banner__conteudo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+}
+
+.banner__texto {
+    flex: 1 1 50%;
+}
+
+.banner__texto p {
+    font-size: 1.125rem;
+    color: var(--cor-texto-suave);
+    margin-bottom: 2rem;
+}
+
+.banner__imagem {
+    flex: 1 1 45%;
+}
+
+/* =========================================
+   SEÇÃO SOBRE NÓS
+   ========================================= */
+.sobre__conteudo {
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+}
+
+.sobre__imagem {
+    flex: 1 1 45%;
+}
+
+.sobre__texto {
+    flex: 1 1 55%;
+}
+
+.sobre__texto p {
+    margin-bottom: 1.5rem;
+}
+
+.valores-lista li {
+    margin-bottom: 0.75rem;
+    padding-left: 1.25rem;
+    position: relative;
+}
+
+.valores-lista li::before {
+    content: "•";
+    color: var(--cor-primaria);
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+/* =========================================
+   SEÇÃO SERVIÇOS (CSS GRID)
+   ========================================= */
+.servicos__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.card-servico {
+    background-color: var(--cor-fundo);
+    padding: 2rem;
+    border-radius: var(--raio-borda);
+    border: 0.0625rem solid var(--cor-borda);
+    transition: var(--transicao);
+}
+
+.card-servico:hover {
+    transform: translateY(-0.3rem);
+    box-shadow: 0 0.625rem 1.5rem rgba(15, 23, 42, 0.08);
+    border-color: var(--cor-primaria);
+}
+
+.card-servico p {
+    color: var(--cor-texto-suave);
+    font-size: 0.95rem;
+}
+
+/* =========================================
+   SEÇÃO DEPOIMENTOS (CSS GRID)
+   ========================================= */
+.depoimentos__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.card-depoimento {
+    background-color: var(--cor-fundo-alt);
+    padding: 2rem;
+    border-radius: var(--raio-borda);
+    border-left: 0.25rem solid var(--cor-primaria);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.card-depoimento p {
+    font-style: italic;
+    margin-bottom: 1.5rem;
+}
+
+.card-depoimento footer strong {
+    display: block;
+    color: var(--cor-secundaria);
+}
+
+.card-depoimento footer span {
+    font-size: 0.875rem;
+    color: var(--cor-texto-suave);
+}
+
+/* =========================================
+   SEÇÃO CONTATO
+   ========================================= */
+.contato__conteudo {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 4rem;
+    align-items: start;
+}
+
+.contato__info p {
+    margin-bottom: 2rem;
+    color: var(--cor-texto-suave);
+}
+
+.info-lista li {
+    margin-bottom: 1rem;
+    font-size: 1rem;
+}
+
+.contato__form {
+    background-color: var(--cor-fundo);
+    padding: 2.5rem;
+    border-radius: var(--raio-borda);
+    border: 0.0625rem solid var(--cor-borda);
+}
+
+.campo-grupo {
+    margin-bottom: 1.25rem;
+}
+
+.campo-grupo label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: var(--cor-secundaria);
+}
+
+.campo-grupo input,
+.campo-grupo textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 0.0625rem solid var(--cor-borda);
+    border-radius: var(--raio-borda);
+    font-family: inherit;
+    font-size: 1rem;
+    transition: var(--transicao);
+}
+
+.campo-grupo input:focus,
+.campo-grupo textarea:focus {
+    outline: none;
+    border-color: var(--cor-primaria);
+}
+
+.contato__form .btn-primario {
+    width: 100%;
+}
+
+/* =========================================
+   RODAPÉ
+   ========================================= */
+.rodape {
+    background-color: var(--cor-secundaria);
+    color: #ffffff;
+    text-align: center;
+    padding: 2rem 0;
+    font-size: 0.9rem;
+}
+
+/* =========================================
+   MEDIA QUERIES (RESPONSIVIDADE)
+   ========================================= */
+
+/* Tablets e telas médias (até 992px / 62rem) */
+@media (max-width: 62rem) {
+    .banner__conteudo,
+    .sobre__conteudo {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .valores-lista li {
+        text-align: left;
+    }
+
+    .servicos__grid,
+    .depoimentos__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contato__conteudo {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+    }
+}
+
+/* Celulares e telas pequenas (até 768px / 48rem) */
+@media (max-width: 48rem) {
+    .secao-espacamento {
+        padding: 3.5rem 0;
+    }
+
+    /* Ativa o botão hambúrguer */
+    .menu-icone {
+        display: block;
+        font-size: 1.75rem;
+        cursor: pointer;
+        color: var(--cor-secundaria);
+    }
+
+    .navegacao {
+        display: none;
+        width: 100%;
+        padding-top: 1rem;
+    }
+
+    /* Exibe o menu quando o checkbox estiver marcado */
+    .menu-checkbox:checked ~ .navegacao {
+        display: block;
+    }
+
+    .navegacao__lista {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+        border-top: 0.0625rem solid var(--cor-borda);
+        padding-top: 1rem;
+    }
+
+    .servicos__grid,
+    .depoimentos__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contato__form {
+        padding: 1.5rem;
+    }
+}

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewpot" content="width=device-width, initial-scale=1.0">
+    <title>Agência Criativa Web | Design & Estratégia Digital</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<!-- Cabeçalho e Navegação (Flexbox) -->
+<header class="cabecalho">
+    <div class="container cabecalho_conteudo">
+        <a href="#home" class="logo">Agência <span>Criativa Web</span></a>
+
+        <!-- Menu Hambúrguer puro CSS para telas menores -->
+        <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+        <label for="menu-toggle" class="menu-icone" aria-label="Abrir menu">&#9776;</label>
+
+        <nav class="navegacao">
+            <ul class="navegacao_lista">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#sobre">Sobre Nós</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#depoimentos">Depoimentos</a></li>
+                <li><a href="#contato" class="btn-destaque" >Contato</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <!-- Seção Home / Banner -->
+    <section id="home" class="banner">
+        <div class="container banner_conteudo">
+            <div class="banner_texto">
+                <h1>Transformamos ideias em experiências digitais memoráveis.</h1>
+                <p>Design estratégico, interfaces modernas e desenvolvimento web de alta performance para destacar a sua marca no mercado.</p>
+                <a href="#servicos" class="btn-primario">Conheça nossos serviços</a>
+            </div>
+            <div class="banner-imagem">
+                <!-- Uso de srcset e sizes para carregamento responsivo -->
+                <img
+                   src="https://unsplash.com"
+                   srcset="https://unsplash.com 480w,
+                           https://unsplash.com 800w,
+                           https://unsplash.com 1200w"
+                   sizes="(max-width: 768px) 90vw, 45vw"
+                   alt="Equipe da Agência Criativa Web colaborando em um projeto digital">
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre Nós -->
+    <section id="sobre" class="sobre secao-espacamento">
+        <div class="container sobre_conteudo">
+            <div class="sobre_imagem">
+                <img
+                        src="https://unsplash.com"
+                        srcset="https://unsplash.com 480w,
+                                https://unsplash.com 800w"
+                        sizes="(max-width: 768px) 90vw, 40vw"
+                        alt="Reunião de planejamento criativo">
+            </div>
+            <div class="sobre_texto">
+                <span class="subtitulo">Quem somos</span>
+                <h2>Inovação, estética e resultados reais</h2>
+                <p>A <strong>Agência Criativa Web</strong>nasceu com o propósito de conectar marcas a pessoas por meio de soluções digitais inteligentes. Unimos design centrado no usuário e código limpo para criar produtos que encantam e convertem.</p>
+                <ul class="valores-lista">
+                    <li><strong>Foco no Usuário:</strong> Interfaces intuitivas e acessíveis.</li>
+                    <li><strong>Transparência:</strong> Comunicação clara em cada etapa do projeto.</li>
+                    <li><strong>Excelência Técnica:</strong> Performance e responsividade garantidas.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Serviços (CSS Grid) -->
+    <section id="servicos" class="servicos secao-espacamento fundo-alternativo">
+        <div class="container">
+            <div class="cabecalho-secao">
+                <span class="subtitulo">O que fazemos</span>
+                <h2>Nossos Serviços</h2>
+            </div>
+
+            <div class="serviços_grid">
+                <article class="card-servico">
+                    <h3>Design Gráfico & Branding</h3>
+                    <p>Criação de identidade visual, logotipos, paletas de cores e manuais de marca que comunicam a essência do seu negócio.</p>
+                </article>
+
+                <article class="card-servico">
+                    <h3>Desenvolvimento Web</h3>
+                    <p>Sites institucionais, landing pages e aplicações web rápidas, seguras, otimizadas para SEO e 100% responsivas.</p>
+                </article>
+
+                <article class="card-servico">
+                    <h3>UI/UX Design</h3>
+                    <p>Prototipagem, arquitetura de informação e testes de usabilidade focados em proporcionar a melhor jornada ao cliente.</p>
+                </article>
+
+                <article class="card-servico">
+                    <h3>E-commerce & Lojas Virtuais</h3>
+                    <p>Plataformas de vendas online completas, com foco em conversão, facilidade de gestão e experiência de checkout fluida.</p>
+                </article>
+
+                <article class="card-servico">
+                    <h3>Consultoria Digital</h3>
+                    <p>Análise de presença digital, auditoria de desempenho e estratégias personalizadas para escalar resultados na web.</p>
+                </article>
+
+                <article class="card-servico">
+                    <h3>Manutenção & Suporte</h3>
+                    <p>Acompanhamento contínuo, atualizações de segurança e otimizações constantes para manter seu site sempre no ar.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Depoimentos -->
+    <section id="depoimentos" class="depoimentos secao-espacamento">
+        <div class="cointainer">
+            <div class="cabecalho-secao">
+                <span class="subtitulo">Feedback</span>
+                <h2>O que dizem nossos clientes</h2>
+            </div>
+
+            <div class="depoimentos_grid">
+                <blockquote class="card-depoimento">
+                    <p>"A Agência Criativa Web superou todas as nossas expectativas. Nosso novo site ficou moderno, rápido e aumentou nossos pedidos de orçamento em 60%."</p>
+                    <footer>
+                        <strong>Mariana Silva</strong>
+                        <span>Diretora de Marketing, InovaTech</span>
+                    </footer>
+                </blockquote>
+
+                <blockquote class="card-depoimento">
+                    <p>"Profissionalismo impecável do início ao fim. A equipe entendeu perfeitamente a nossa identidade e entregou um layout funcional em qualquer celular."</p>
+                    <footer>
+                        <strong>Carlos Mendes</strong>
+                        <span>Fundador, Café Horizonte</span>
+                    </footer>
+                </blockquote>
+
+                <blockquote class="card-depoimento">
+                    <p>"O redesign da nossa plataforma trouxe muito mais clareza para nossos usuários. Recomendo de olhos fechados pelo cuidado técnico e visual."</p>
+                    <footer>
+                        <strong>Fernanda Costa</strong>
+                        <span>CEO, Studio Verde</span>
+                    </footer>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contato" class="contato secao-espacamento fundo-alternativo">
+        <div class="container contato__conteudo">
+            <div class="contato_info">
+                <span class="subtitulo">Fale Conosco</span>
+                <h2>Vamos tirar seu projeto do papel?</h2>
+                <p>Entre em contato pelos nossos canais de atendimento ou envie uma mensagem pelo formulário ao lado.</p>
+
+                <ul class="info-lista">
+                    <li><strong>Endereço:</strong> Av. Paulista, 1000 - Bela Vista, São Paulo - SP</li>
+                    <li><strong>Telefone:</strong> (11) 99999-8888</li>
+                    <li><strong>E-mail:</strong> contato@agenciacriativaweb.com.br</li>
+                </ul>
+            </div>
+
+            <form class="contato_form" action="#" method="post">
+                <div class="campo-grupo">
+                    <label for="nome">Nome Completo</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" placeholder="Conte-nos sobre o seu projeto..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-primario">Enviar Mensagem</button>
+            </form>
+        </div>
+    </section>
+</main>
+
+<!-- Rodapé -->
+
+</body>
+</html>
